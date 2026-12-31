@@ -1,0 +1,52 @@
+.header {
+    background: #16191e;
+}
+
+.header__inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px 28px;
+}
+
+.header__logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+main {
+    max-width: 832px;
+    margin: 0 auto;
+    padding: clamp(32px, 6vw, 64px) 20px;
+}
+
+h1 {
+    margin: 0 0 40px;
+    font-size: clamp(22px, 4vw, 28px);
+    line-height: 1.5;
+    text-align: center;
+}
+
+.thanks__content {
+    padding: 48px 0;
+    text-align: center;
+}
+
+.thanks__heading h1 {
+    text-wrap: balance;
+    word-break: auto-phrase;
+}
+
+.thanks__link {
+    display: inline-block;
+    padding: 13px 24px;
+    border-radius: 5px;
+    background: #16191e;
+    color: #fff;
+    text-decoration: none;
+}
+
+.thanks__link:hover {
+    background: #374151;
+}

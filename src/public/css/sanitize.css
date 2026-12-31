@@ -1,0 +1,39 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #1d242f;
+    background: #fff;
+    font-family: system-ui, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    line-height: 1.6;
+}
+
+button,
+input,
+textarea {
+    margin: 0;
+    font: inherit;
+    color: inherit;
+}
+
+textarea {
+    display: block;
+    resize: vertical;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid #2e65be;
+    outline-offset: 3px;
+}
